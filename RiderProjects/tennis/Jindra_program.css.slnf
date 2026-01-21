@@ -1,0 +1,8 @@
+﻿{
+  "solution": {
+    "path": "tennis.sln",
+    "projects": [
+      "tennis\\tennis.csproj"
+    ]
+  }
+}

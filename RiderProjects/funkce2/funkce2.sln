@@ -1,0 +1,28 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "funkce2", "funkce2\funkce2.csproj", "{528FB2BF-16B5-4FE6-AB64-3809C9C83494}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "tennis", "tennis\tennis.csproj", "{B5025262-190B-4BD8-9AAD-80C4846CE94E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "jednoducha kalkulacka pomoci funkci", "jednoducha kalkulacka pomoci funkci\jednoducha kalkulacka pomoci funkci.csproj", "{0487CF24-F809-4CB7-B910-C58EF8B48EF3}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{528FB2BF-16B5-4FE6-AB64-3809C9C83494}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{528FB2BF-16B5-4FE6-AB64-3809C9C83494}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{528FB2BF-16B5-4FE6-AB64-3809C9C83494}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{528FB2BF-16B5-4FE6-AB64-3809C9C83494}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B5025262-190B-4BD8-9AAD-80C4846CE94E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B5025262-190B-4BD8-9AAD-80C4846CE94E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B5025262-190B-4BD8-9AAD-80C4846CE94E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B5025262-190B-4BD8-9AAD-80C4846CE94E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0487CF24-F809-4CB7-B910-C58EF8B48EF3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0487CF24-F809-4CB7-B910-C58EF8B48EF3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0487CF24-F809-4CB7-B910-C58EF8B48EF3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0487CF24-F809-4CB7-B910-C58EF8B48EF3}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

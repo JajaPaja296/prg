@@ -1,0 +1,25 @@
+﻿using System.Runtime.InteropServices.JavaScript;
+
+string text = "Hello World";
+int cislo   = 123;
+int zbytek = 10 % 3;
+float cislofloat = 123.6f;
+bool jeprihlaseny = true;
+string text6 = "Hello";
+string text7 = "world";
+string text3 = text6 + text7;
+Console.WriteLine(text3);
+Console.WriteLine("Hello World!");
+Console.WriteLine(text);
+Console.WriteLine(cislo);
+Console.WriteLine(cislofloat);
+Console.WriteLine(jeprihlaseny);
+string tex = $"vystup tohoto programu: {text6} {text7} {cislo}";
+Console.Write("ahoj");
+Console.Write("zdar");
+string vstup = Console.ReadLine();
+Console.WriteLine(vstup);
+Console.WriteLine("Zadal jsi; " + vstup);
+Console.WriteLine($"zdar {vstup}");
+int cisl = int.Parse(vstup);
+Console.WriteLine(cisl + 1);

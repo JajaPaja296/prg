@@ -1,0 +1,19 @@
+﻿<Solution>
+  <Folder Name="/SimpleLoops/">
+    <Project Path="Bankomat\Bankomat.csproj" Type="Classic C#" />
+    <Project Path="ciselne cykly\ciselne cykly.csproj" Type="Classic C#" />
+    <Project Path="ConsoleApp1\ConsoleApp1.csproj" Type="Classic C#" />
+    <Project Path="SimpleLoops\SimpleLoops.csproj" Type="Classic C#" />
+    <Project Path="uhadnuti spravneho cisla\uhadnuti spravneho cisla.csproj" Type="Classic C#" />
+  </Folder>
+  <Folder Name="/SolutionFolder1/">
+    <Project Path="ConsoleApp3\ConsoleApp3.csproj" Type="Classic C#" />
+    <Project Path="Matematicke menu\Matematicke menu.csproj" Type="Classic C#" />
+    <Project Path="tennis game\tennis game.csproj" Type="Classic C#" />
+  </Folder>
+  <Project Path="ConsoleApp2\ConsoleApp2.csproj" Type="Classic C#" />
+  <Project Path="deleni cisel 0-100\deleni cisel 0-100.csproj" Type="Classic C#" />
+  <Project Path="prihlaseni\prihlaseni.csproj" Type="Classic C#" />
+  <Project Path="Skolni znamky\Skolni znamky.csproj" Type="Classic C#" />
+  <Project Path="vyberove menu\vyberove menu.csproj" Type="Classic C#" />
+</Solution>

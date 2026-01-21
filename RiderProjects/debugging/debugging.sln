@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "debugging", "debugging\debugging.csproj", "{8D0D8871-9B1C-407A-ACF6-F16C532AF74E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "debugging-medium", "debugging-medium\debugging-medium.csproj", "{0AD3B69C-4977-422F-A555-14B561D70EDB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8D0D8871-9B1C-407A-ACF6-F16C532AF74E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D0D8871-9B1C-407A-ACF6-F16C532AF74E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D0D8871-9B1C-407A-ACF6-F16C532AF74E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D0D8871-9B1C-407A-ACF6-F16C532AF74E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0AD3B69C-4977-422F-A555-14B561D70EDB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0AD3B69C-4977-422F-A555-14B561D70EDB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0AD3B69C-4977-422F-A555-14B561D70EDB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0AD3B69C-4977-422F-A555-14B561D70EDB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,9 @@
+﻿{
+  "solution": {
+    "path": "debugging.sln",
+    "projects": [
+      "debugging-medium\\debugging-medium.csproj",
+      "debugging\\debugging.csproj"
+    ]
+  }
+}

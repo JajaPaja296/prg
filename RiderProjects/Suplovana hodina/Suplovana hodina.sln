@@ -1,0 +1,16 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Suplovana hodina", "Suplovana hodina\Suplovana hodina.csproj", "{572CE388-A07C-46C5-B900-6D99C17CA792}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{572CE388-A07C-46C5-B900-6D99C17CA792}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{572CE388-A07C-46C5-B900-6D99C17CA792}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{572CE388-A07C-46C5-B900-6D99C17CA792}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{572CE388-A07C-46C5-B900-6D99C17CA792}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
